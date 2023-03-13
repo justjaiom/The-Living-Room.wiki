@@ -3,7 +3,7 @@
 <table>
 <tr>
 <td>
-  Welcome to The Living Room Bed and Breakfast located in 2402 Avenue Q 1/2, Galveston, TX 77550. Here at The Living Room, we are committed to providing you with an enjoyable and comfortable stay. This README document provides information on the copyrighted materials and libraries we used in building our website and software.
+  Welcome to The Living Room Bed and Breakfast located in 2402 Avenue Q 1/2, Galveston, TX 77550. Here at The Living Room, we are committed to providing you with an enjoyable and comfortable stay. This Wiki document provides information on the copyrighted materials and libraries we used in building our website and software.
 </td>
 </tr>
 </table>
