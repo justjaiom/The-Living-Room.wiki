@@ -1,4 +1,4 @@
-# ![The Living Room](image_link)
+# ![The Living Room](C:\Users\jaiom\fbla project\The-Living-Room\docs\imgs\logo2.png)
 # What are We?
 <table>
 <tr>
